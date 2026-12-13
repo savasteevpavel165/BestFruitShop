@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Unbounded:wght@200..900&display=swap');
+body{
+    font-family: Rubik;
+    background: linear-gradient(90deg, #ffffff  0%,  #d9ff00 100%);
+}
+.navbar .navbar-nav .nav-item .nav-link{
+    color: rgb(255, 255, 255);
+}
+.navbar .navbar-nav .nav-item .nav-link.active{
+    color:#d9ff00;
+}
+.navbar-brand img{
+    width: 40px;
+}
+.navbar-toggler{
+    background-color:#d9ff00;
+    color: rgb(255, 255, 255);
+}
+.nav-right{
+    color: rgb(244, 217, 217);
+    background: linear-gradient(270deg,#d9ff00  0%,  #ffffff 100%);
+}
+.card{
+    color: rgb(0, 0, 0);
+    background: linear-gradient(270deg,#d9ff00  0%,  #ffffff 100%);
+}
+.card-body a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.slide-text,
+.footer-text{
+    color: rgb(0, 0, 0);
+    margin: auto auto;
+}
+footer{
+    background: linear-gradient(270deg, #50f703  0%,  #ffffff 100%);
+}
+.icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+p,
+h1{
+    color: rgb(0, 0, 0);
+}
+.btn-warning{
+background: linear-gradient(270deg,#d9ff00  0%,  #ffffff 100%);
+}
+.phone-anime{
+    animation: myAnime 2s ease 0s infinite normal forwards;
+}
+@keyframes myAnime{
+    0%,
+    100%{
+        transform: translateX(0%);
+        transform-origin: 50% 50%;
+    }
+    15%{
+        transform: translateX(-30px) rotate(-6deg);
+    }
+    30%{
+        transform: translateX(15px) rotate(6deg);
+    }
+    45%{
+        transform: translateX(-15px) rotate(-3.6deg);
+    }
+    60%{
+        transform: translateX(9px) rotate(2.5deg);
+    }
+    75%{
+        transform: translateX(-6px) rotate(1.2deg);
+    }
+}
+
+@media(max-width: 750px){
+    .carousel-indicators{
+        display: none;
+    }
+}
+img{
+    width: 200px;
+}
+.adres-card{
+    border: solid;
+    border-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 30px;
+}
